@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Каталог рецептів</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main>
+    <h1>Каталог рецептів</h1>
+    <div class="controls">
+      <div class="field">
+        <label for="search">Пошук за назвою</label>
+        <input id="search" type="search" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="sort">Сортування за часом</label>
+        <select id="sort">
+          <option value="none">Без сортування</option>
+          <option value="asc">Спочатку швидкі</option>
+          <option value="desc">Спочатку тривалі</option>
+        </select>
+      </div>
+    </div>
+    <p id="status" role="status"></p>
+    <ul id="items"></ul>
+    <footer><p id="build"></p></footer>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
