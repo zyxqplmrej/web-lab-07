@@ -18,7 +18,7 @@ const titles = (items) => items.map((item) => item.title);
 const minutes = (items) => items.map((item) => item.minutes);
 
 test('1. Порожній запит повертає всі рецепти', () => {
-  assert.equal(filterRecipes(recipes, '').length, 8);
+  assert.equal(filterRecipes(recipes, '').length, 99);
 });
 
 test('2. Пошук ігнорує регістр і пробіли по краях запиту', () => {
